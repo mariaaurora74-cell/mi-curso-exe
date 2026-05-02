@@ -1,0 +1,1018 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260502202917I3GZ7K</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260502202917VILPPA</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>RETO AI CHALLENGE. DIBUJANDO CON FUNCIONES</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Aurora Fernández González</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777744300175</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1777743695174-3lc3reyku</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Título. Descripción de la SdA</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Título. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777743695174-3lc3reyku</odePageId>
+      <odeBlockId>block-1777743728143-vszw5gh7b</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777743695174-3lc3reyku</odePageId>
+          <odeBlockId>block-1777743728143-vszw5gh7b</odeBlockId>
+          <odeIdeviceId>idevice-1777743728142-yt93b6ioe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>RETO AI CHALLENGE. DIBUJANDO CON FUNCIONES</p>
+<p>Paso1. Los alumnos deberán generar una imagen utilizando algún programa de IA. El prompt deberá ser, más o menos, el siguiente: "Genera una imagen minimalista lineal de montañas, sol y una carretera infinita".</p>
+<p>Paso 2. Calcar la imagen en Desmos o Geogebra. Deben identificar qué partes son rectas (carretera, rayos de sol...) y cuáles son parábolas (la cima de las montañas o el arco del sol).</p>
+<p>Paso 3. Ajustar los parámetros m,n para las rectas (y =mx+n) y a,b y c para las parábolas hasta que encajen sobre la imagen.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777743728142-yt93b6ioe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>RETO AI CHALLENGE. DIBUJANDO CON FUNCIONES</p>\n<p>Paso1. Los alumnos deberán generar una imagen utilizando algún programa de IA. El prompt deberá ser, más o menos, el siguiente: \"Genera una imagen minimalista lineal de montañas, sol y una carretera infinita\".</p>\n<p>Paso 2. Calcar la imagen en Desmos o Geogebra. Deben identificar qué partes son rectas (carretera, rayos de sol...) y cuáles son parábolas (la cima de las montañas o el arco del sol).</p>\n<p>Paso 3. Ajustar los parámetros m,n para las rectas (y =mx+n) y a,b y c para las parábolas hasta que encajen sobre la imagen.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777741871912-a5tayvs0q</odePageId>
+  <odeParentPageId>page-1777743695174-3lc3reyku</odeParentPageId>
+  <pageName>Información</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777741871912-a5tayvs0q</odePageId>
+      <odeBlockId>block-1777741880141-9lahtz1z5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777741871912-a5tayvs0q</odePageId>
+          <odeBlockId>block-1777741880141-9lahtz1z5</odeBlockId>
+          <odeIdeviceId>idevice-1777741880140-yshtejw5i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>3ºESO</p>
+<p>Matemáticas</p>
+<p>Agrupamientos y organización espacial: En un principio, los alumnos se  distribuirán en el aula de informática utilizando cada uno un pc o tablet, según disponibilidad. En el caso de que no haya equipos suficientes, podrán agruparse por parejas. Para la segunda parte de la actividad, formarán parejas, para realizar un análisis de resultados y redactar un informe de conclusiones.</p>
+<p>Temporalización: 2 sesiones</p>
+<p>Productos: Infografía, por parejas, explicando como modificar funciones mediante transformaciones, y un vídeo resumen de todas las imágenes trabajadas de forma individual.</p>
+<p>Herramientas: Desmos, </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777741880140-yshtejw5i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>3ºESO</p>\n<p>Matemáticas</p>\n<p>Agrupamientos y organización espacial: En un principio, los alumnos se  distribuirán en el aula de informática utilizando cada uno un pc o tablet, según disponibilidad. En el caso de que no haya equipos suficientes, podrán agruparse por parejas. Para la segunda parte de la actividad, formarán parejas, para realizar un análisis de resultados y redactar un informe de conclusiones.</p>\n<p>Temporalización: 2 sesiones</p>\n<p>Productos: Infografía, por parejas, explicando como modificar funciones mediante transformaciones, y un vídeo resumen de todas las imágenes trabajadas de forma individual.</p>\n<p>Herramientas: Desmos, </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777741152320-5cknl2mp1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1.Intención educativa</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1.Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742108764-pymbh411p</odePageId>
+  <odeParentPageId>page-1777741152320-5cknl2mp1</odeParentPageId>
+  <pageName>Justificación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Justificación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742108764-pymbh411p</odePageId>
+      <odeBlockId>block-1777742120004-5b91kp68e</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742108764-pymbh411p</odePageId>
+          <odeBlockId>block-1777742120004-5b91kp68e</odeBlockId>
+          <odeIdeviceId>idevice-1777742120003-5run6t4id</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La actividad sobre transformaciones de funciones (traslaciones, simetrías, estiramientos y compresiones) se justifica porque permite al alumnado comprender cómo los cambios en la expresión algebraica de una función afectan a su representación gráfica. En 3º de ESO, este contenido es clave para consolidar la competencia matemática, ya que conecta el lenguaje algebraico con el geométrico y favorece una visión más global de las funciones.</p>
+<p>Además, trabajar las transformaciones de manera manipulativa, visual o mediante herramientas digitales (como Desmos o GeoGebra) facilita que los estudiantes construyan significados profundos y no memoricen reglas de forma aislada. La actividad fomenta el razonamiento, la experimentación y la capacidad de detectar patrones, habilidades esenciales en el currículo de matemáticas.</p>
+<p>También contribuye al desarrollo de competencias transversales: interpretación de información visual, comunicación matemática, autonomía en el aprendizaje y uso responsable de herramientas tecnológicas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742120003-5run6t4id","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La actividad sobre transformaciones de funciones (traslaciones, simetrías, estiramientos y compresiones) se justifica porque permite al alumnado comprender cómo los cambios en la expresión algebraica de una función afectan a su representación gráfica. En 3º de ESO, este contenido es clave para consolidar la competencia matemática, ya que conecta el lenguaje algebraico con el geométrico y favorece una visión más global de las funciones.</p>\n<p>Además, trabajar las transformaciones de manera manipulativa, visual o mediante herramientas digitales (como Desmos o GeoGebra) facilita que los estudiantes construyan significados profundos y no memoricen reglas de forma aislada. La actividad fomenta el razonamiento, la experimentación y la capacidad de detectar patrones, habilidades esenciales en el currículo de matemáticas.</p>\n<p>También contribuye al desarrollo de competencias transversales: interpretación de información visual, comunicación matemática, autonomía en el aprendizaje y uso responsable de herramientas tecnológicas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742178095-zg229l1rr</odePageId>
+  <odeParentPageId>page-1777741152320-5cknl2mp1</odeParentPageId>
+  <pageName>Impacto esperado</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Impacto esperado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742178095-zg229l1rr</odePageId>
+      <odeBlockId>block-1777742181507-mx9247ye0</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742178095-zg229l1rr</odePageId>
+          <odeBlockId>block-1777742181507-mx9247ye0</odeBlockId>
+          <odeIdeviceId>idevice-1777742181506-romewg4e3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Impacto esperado en el alumnado<br />Se espera que, tras la actividad, los alumnos:</p>
+<p>Comprendan cómo se relaciona la ecuación de una función con su gráfica, identificando el efecto de cada parámetro.<br />Reconozcan patrones en las transformaciones y puedan anticipar el resultado de una modificación sin necesidad de representarla siempre.<br />Mejoren su competencia gráfica, interpretando y comparando funciones de forma más ágil.<br />Desarrollen pensamiento algebraico, al conectar cambios simbólicos con consecuencias visuales.<br />Aumenten su motivación, al trabajar con representaciones dinámicas y actividades exploratorias que permiten descubrir reglas por sí mismos.<br />Ganen autonomía, al ser capaces de verificar sus conjeturas mediante herramientas digitales o razonamiento propio.<br />Fortalezcan la comprensión conceptual, lo que facilitará el estudio de funciones más complejas en cursos posteriores (lineales, cuadráticas, exponenciales…).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742181506-romewg4e3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Impacto esperado en el alumnado<br />Se espera que, tras la actividad, los alumnos:</p>\n<p>Comprendan cómo se relaciona la ecuación de una función con su gráfica, identificando el efecto de cada parámetro.<br />Reconozcan patrones en las transformaciones y puedan anticipar el resultado de una modificación sin necesidad de representarla siempre.<br />Mejoren su competencia gráfica, interpretando y comparando funciones de forma más ágil.<br />Desarrollen pensamiento algebraico, al conectar cambios simbólicos con consecuencias visuales.<br />Aumenten su motivación, al trabajar con representaciones dinámicas y actividades exploratorias que permiten descubrir reglas por sí mismos.<br />Ganen autonomía, al ser capaces de verificar sus conjeturas mediante herramientas digitales o razonamiento propio.<br />Fortalezcan la comprensión conceptual, lo que facilitará el estudio de funciones más complejas en cursos posteriores (lineales, cuadráticas, exponenciales…).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742336493-6282chxz4</odePageId>
+  <odeParentPageId>page-1777741152320-5cknl2mp1</odeParentPageId>
+  <pageName>ODS</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ODS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742336493-6282chxz4</odePageId>
+      <odeBlockId>block-1777742363816-c50asvh9r</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742336493-6282chxz4</odePageId>
+          <odeBlockId>block-1777742363816-c50asvh9r</odeBlockId>
+          <odeIdeviceId>idevice-1777742363815-jovg4rroj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Relación con los ODS (Objetivos de Desarrollo Sostenible)<br />Aunque las transformaciones de funciones son un contenido matemático abstracto, se conectan de forma significativa con varios ODS porque desarrollan competencias clave para comprender y actuar sobre problemas globales.</p>
+<p>ODS 4: Educación de calidad<br />La actividad promueve una educación inclusiva y de calidad, fomentando el pensamiento crítico, la resolución de problemas y el uso de herramientas digitales.<br />El trabajo con funciones y sus transformaciones fortalece la competencia matemática, esencial para el aprendizaje a lo largo de la vida.<br />ODS 9: Industria, innovación e infraestructura<br />Comprender cómo cambian las funciones al modificar parámetros es una base conceptual para interpretar modelos matemáticos usados en ingeniería, economía, física o tecnología.<br />El uso de software como GeoGebra impulsa la alfabetización digital, clave para la innovación.<br />ODS 10: Reducción de las desigualdades<br />Actividades visuales, manipulativas y digitales permiten atender a la diversidad, ofreciendo múltiples vías de acceso al aprendizaje.<br />Se favorece la equidad al permitir que todos los estudiantes comprendan conceptos abstractos mediante representaciones accesibles.<br />ODS 11: Ciudades y comunidades sostenibles<br />Las funciones y sus transformaciones se utilizan para modelizar fenómenos urbanos: crecimiento poblacional, movilidad, consumo energético o contaminación.<br />La actividad puede incluir ejemplos contextualizados que acerquen al alumnado a la lectura crítica de datos reales.<br />ODS 13: Acción por el clima<br />Las transformaciones de funciones ayudan a interpretar gráficas de cambio climático, como variaciones de temperatura, emisiones o niveles de CO₂.<br />El alumnado desarrolla la capacidad de analizar tendencias y prever escenarios, una habilidad clave para la toma de decisiones informada.<br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742363815-jovg4rroj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Relación con los ODS (Objetivos de Desarrollo Sostenible)<br />Aunque las transformaciones de funciones son un contenido matemático abstracto, se conectan de forma significativa con varios ODS porque desarrollan competencias clave para comprender y actuar sobre problemas globales.</p>\n<p>ODS 4: Educación de calidad<br />La actividad promueve una educación inclusiva y de calidad, fomentando el pensamiento crítico, la resolución de problemas y el uso de herramientas digitales.<br />El trabajo con funciones y sus transformaciones fortalece la competencia matemática, esencial para el aprendizaje a lo largo de la vida.<br />ODS 9: Industria, innovación e infraestructura<br />Comprender cómo cambian las funciones al modificar parámetros es una base conceptual para interpretar modelos matemáticos usados en ingeniería, economía, física o tecnología.<br />El uso de software como GeoGebra impulsa la alfabetización digital, clave para la innovación.<br />ODS 10: Reducción de las desigualdades<br />Actividades visuales, manipulativas y digitales permiten atender a la diversidad, ofreciendo múltiples vías de acceso al aprendizaje.<br />Se favorece la equidad al permitir que todos los estudiantes comprendan conceptos abstractos mediante representaciones accesibles.<br />ODS 11: Ciudades y comunidades sostenibles<br />Las funciones y sus transformaciones se utilizan para modelizar fenómenos urbanos: crecimiento poblacional, movilidad, consumo energético o contaminación.<br />La actividad puede incluir ejemplos contextualizados que acerquen al alumnado a la lectura crítica de datos reales.<br />ODS 13: Acción por el clima<br />Las transformaciones de funciones ayudan a interpretar gráficas de cambio climático, como variaciones de temperatura, emisiones o niveles de CO₂.<br />El alumnado desarrolla la capacidad de analizar tendencias y prever escenarios, una habilidad clave para la toma de decisiones informada.<br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742424558-o4j40zggg</odePageId>
+  <odeParentPageId>page-1777741152320-5cknl2mp1</odeParentPageId>
+  <pageName>Retos del siglo XXI</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Retos del siglo XXI</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742424558-o4j40zggg</odePageId>
+      <odeBlockId>block-1777742433891-zowv7k541</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742424558-o4j40zggg</odePageId>
+          <odeBlockId>block-1777742433891-zowv7k541</odeBlockId>
+          <odeIdeviceId>idevice-1777742433889-peev09am3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Relación con los retos del siglo XXI<br />La actividad contribuye directamente a preparar al alumnado para los desafíos actuales:</p>
+<p>1. Pensamiento crítico y análisis de datos<br />Interpretar cómo cambian las funciones desarrolla la capacidad de analizar información visual, detectar patrones y cuestionar conclusiones.<br />Estas habilidades son esenciales en un mundo saturado de datos y gráficos.<br />2. Competencia digital<br />El uso de herramientas tecnológicas para manipular funciones fomenta una relación activa y crítica con la tecnología.<br />Se prepara al alumnado para entornos donde la visualización y el modelado digital son imprescindibles.<br />3. Resolución de problemas complejos<br />Las transformaciones de funciones permiten comprender modelos matemáticos que se aplican a fenómenos reales: economía, biología, física, sostenibilidad.<br />Esto entrena la capacidad de abordar problemas multidisciplinares, uno de los retos clave del siglo XXI.<br />4. Aprendizaje autónomo y adaptabilidad<br />La exploración guiada de funciones favorece la autonomía, la experimentación y la capacidad de aprender de los errores.<br />Estas competencias son fundamentales en un mundo cambiante donde los conocimientos se renuevan constantemente.<br />5. Comunicación y alfabetización científica<br />Interpretar y explicar gráficas es una habilidad esencial para comprender noticias, informes y debates sociales.<br />La actividad fortalece la capacidad de comunicar información cuantitativa, imprescindible para la ciudadanía activa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742433889-peev09am3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Relación con los retos del siglo XXI<br />La actividad contribuye directamente a preparar al alumnado para los desafíos actuales:</p>\n<p>1. Pensamiento crítico y análisis de datos<br />Interpretar cómo cambian las funciones desarrolla la capacidad de analizar información visual, detectar patrones y cuestionar conclusiones.<br />Estas habilidades son esenciales en un mundo saturado de datos y gráficos.<br />2. Competencia digital<br />El uso de herramientas tecnológicas para manipular funciones fomenta una relación activa y crítica con la tecnología.<br />Se prepara al alumnado para entornos donde la visualización y el modelado digital son imprescindibles.<br />3. Resolución de problemas complejos<br />Las transformaciones de funciones permiten comprender modelos matemáticos que se aplican a fenómenos reales: economía, biología, física, sostenibilidad.<br />Esto entrena la capacidad de abordar problemas multidisciplinares, uno de los retos clave del siglo XXI.<br />4. Aprendizaje autónomo y adaptabilidad<br />La exploración guiada de funciones favorece la autonomía, la experimentación y la capacidad de aprender de los errores.<br />Estas competencias son fundamentales en un mundo cambiante donde los conocimientos se renuevan constantemente.<br />5. Comunicación y alfabetización científica<br />Interpretar y explicar gráficas es una habilidad esencial para comprender noticias, informes y debates sociales.<br />La actividad fortalece la capacidad de comunicar información cuantitativa, imprescindible para la ciudadanía activa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742310603-r86w2yuqk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2.Elementos curriculares</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2.Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2.Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742484237-95acj9504</odePageId>
+  <odeParentPageId>page-1777742310603-r86w2yuqk</odeParentPageId>
+  <pageName>Competencias Clave</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Competencias Clave</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742484237-95acj9504</odePageId>
+      <odeBlockId>block-1777742653502-v8gf60yyl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742484237-95acj9504</odePageId>
+          <odeBlockId>block-1777742653502-v8gf60yyl</odeBlockId>
+          <odeIdeviceId>idevice-1777742653500-yfwsqgmcv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>CCL – Competencia en comunicación lingüística<br />Expresa de forma oral y escrita las conclusiones obtenidas al analizar y comparar funciones y sus transformaciones.<br />Utiliza vocabulario matemático preciso (traslación, simetría, estiramiento, parámetro…).<br />CP – Competencia personal, social y de aprender a aprender<br />Desarrolla estrategias de autoevaluación al comprobar si sus predicciones sobre las transformaciones son correctas.<br />Gestiona la frustración y persevera ante tareas de exploración y ensayo-error.<br />STEM – Competencia matemática y en ciencia, tecnología e ingeniería<br />Interpreta y representa funciones y sus transformaciones.<br />Utiliza herramientas digitales para modelizar y visualizar fenómenos.<br />Establece relaciones entre expresiones algebraicas y representaciones gráficas.<br />CD – Competencia digital<br />Maneja aplicaciones como GeoGebra para manipular funciones.<br />Evalúa la fiabilidad de representaciones gráficas y datos.<br />CPSAA – Competencia personal, social y aprender a aprender<br />Trabaja de forma cooperativa en la resolución de problemas.<br />Reflexiona sobre su propio proceso de aprendizaje.<br />CC – Competencia ciudadana<br />Interpreta gráficas relacionadas con fenómenos sociales, económicos o ambientales.<br />Desarrolla pensamiento crítico ante la información cuantitativa.<br />CE – Competencia emprendedora<br />Propone estrategias para resolver problemas abiertos.<br />Toma decisiones basadas en la interpretación de modelos matemáticos.<br />CCEC – Competencia en conciencia y expresión cultural<br />Reconoce el valor de las representaciones visuales como forma de comunicación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742653500-yfwsqgmcv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>CCL – Competencia en comunicación lingüística<br />Expresa de forma oral y escrita las conclusiones obtenidas al analizar y comparar funciones y sus transformaciones.<br />Utiliza vocabulario matemático preciso (traslación, simetría, estiramiento, parámetro…).<br />CP – Competencia personal, social y de aprender a aprender<br />Desarrolla estrategias de autoevaluación al comprobar si sus predicciones sobre las transformaciones son correctas.<br />Gestiona la frustración y persevera ante tareas de exploración y ensayo-error.<br />STEM – Competencia matemática y en ciencia, tecnología e ingeniería<br />Interpreta y representa funciones y sus transformaciones.<br />Utiliza herramientas digitales para modelizar y visualizar fenómenos.<br />Establece relaciones entre expresiones algebraicas y representaciones gráficas.<br />CD – Competencia digital<br />Maneja aplicaciones como GeoGebra para manipular funciones.<br />Evalúa la fiabilidad de representaciones gráficas y datos.<br />CPSAA – Competencia personal, social y aprender a aprender<br />Trabaja de forma cooperativa en la resolución de problemas.<br />Reflexiona sobre su propio proceso de aprendizaje.<br />CC – Competencia ciudadana<br />Interpreta gráficas relacionadas con fenómenos sociales, económicos o ambientales.<br />Desarrolla pensamiento crítico ante la información cuantitativa.<br />CE – Competencia emprendedora<br />Propone estrategias para resolver problemas abiertos.<br />Toma decisiones basadas en la interpretación de modelos matemáticos.<br />CCEC – Competencia en conciencia y expresión cultural<br />Reconoce el valor de las representaciones visuales como forma de comunicación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742500775-4wnzwzvvh</odePageId>
+  <odeParentPageId>page-1777742310603-r86w2yuqk</odeParentPageId>
+  <pageName>Competencias específicas</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Competencias específicas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742500775-4wnzwzvvh</odePageId>
+      <odeBlockId>block-1777742662253-8lno7iko7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742500775-4wnzwzvvh</odePageId>
+          <odeBlockId>block-1777742662253-8lno7iko7</odeBlockId>
+          <odeIdeviceId>idevice-1777742662251-mebkjnucv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>CE1. Resolver problemas matemáticos<br />Aplica transformaciones de funciones para analizar situaciones reales.<br />Utiliza diferentes representaciones (gráfica, algebraica, tabular).<br />CE2. Modelizar<br />Interpreta fenómenos mediante funciones y analiza cómo cambian al modificar parámetros.<br />CE3. Razonar y argumentar<br />Justifica de forma lógica el efecto de cada parámetro en la gráfica de una función.<br />CE4. Representar<br />Representa funciones y sus transformaciones con precisión, tanto manualmente como con herramientas digitales.<br />CE5. Utilizar herramientas tecnológicas<br />Emplea software matemático para explorar, verificar y comunicar resultados.<br />CE6. Conectar<br />Relaciona las transformaciones de funciones con fenómenos de crecimiento, desplazamientos, simetrías o escalas presentes en la vida real.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742662251-mebkjnucv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>CE1. Resolver problemas matemáticos<br />Aplica transformaciones de funciones para analizar situaciones reales.<br />Utiliza diferentes representaciones (gráfica, algebraica, tabular).<br />CE2. Modelizar<br />Interpreta fenómenos mediante funciones y analiza cómo cambian al modificar parámetros.<br />CE3. Razonar y argumentar<br />Justifica de forma lógica el efecto de cada parámetro en la gráfica de una función.<br />CE4. Representar<br />Representa funciones y sus transformaciones con precisión, tanto manualmente como con herramientas digitales.<br />CE5. Utilizar herramientas tecnológicas<br />Emplea software matemático para explorar, verificar y comunicar resultados.<br />CE6. Conectar<br />Relaciona las transformaciones de funciones con fenómenos de crecimiento, desplazamientos, simetrías o escalas presentes en la vida real.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742512411-yjrnyiexv</odePageId>
+  <odeParentPageId>page-1777742310603-r86w2yuqk</odeParentPageId>
+  <pageName>Saberes Básicos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Saberes Básicos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742512411-yjrnyiexv</odePageId>
+      <odeBlockId>block-1777742692710-zjnt71l9z</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742512411-yjrnyiexv</odePageId>
+          <odeBlockId>block-1777742692710-zjnt71l9z</odeBlockId>
+          <odeIdeviceId>idevice-1777742692709-y7797ndn9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bloque: Sentido algebraico<br />Funciones: concepto, representación y análisis.<br />Transformaciones elementales:</p>
+<p>Traslaciones horizontales y verticales.<br />Simetrías respecto a ejes.<br />Estiramientos y compresiones.<br />Cambios en parámetros y su efecto en la gráfica.<br />Bloque: Sentido funcional<br />Interpretación de gráficas en contextos reales.<br />Relación entre expresión algebraica y representación gráfica.<br />Uso de tecnologías para la representación dinámica de funciones.<br />Bloque: Sentido computacional<br />Uso de herramientas digitales para explorar patrones.<br />Verificación de conjeturas mediante software interactivo.<br />Bloque: Resolución de problemas<br />Estrategias de modelización.<br />Análisis de variaciones y tendencias.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742692709-y7797ndn9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bloque: Sentido algebraico<br />Funciones: concepto, representación y análisis.<br />Transformaciones elementales:</p>\n<p>Traslaciones horizontales y verticales.<br />Simetrías respecto a ejes.<br />Estiramientos y compresiones.<br />Cambios en parámetros y su efecto en la gráfica.<br />Bloque: Sentido funcional<br />Interpretación de gráficas en contextos reales.<br />Relación entre expresión algebraica y representación gráfica.<br />Uso de tecnologías para la representación dinámica de funciones.<br />Bloque: Sentido computacional<br />Uso de herramientas digitales para explorar patrones.<br />Verificación de conjeturas mediante software interactivo.<br />Bloque: Resolución de problemas<br />Estrategias de modelización.<br />Análisis de variaciones y tendencias.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742527676-w6qbxswc3</odePageId>
+  <odeParentPageId>page-1777742310603-r86w2yuqk</odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742527676-w6qbxswc3</odePageId>
+      <odeBlockId>block-1777742728288-wocsc12fy</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742527676-w6qbxswc3</odePageId>
+          <odeBlockId>block-1777742728288-wocsc12fy</odeBlockId>
+          <odeIdeviceId>idevice-1777742728285-8get423en</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>CE1.1<br />Identifica y describe el efecto de modificar parámetros en funciones básicas (lineales, cuadráticas, etc.).<br />CE1.2<br />Representa gráficamente funciones transformadas y verifica la coherencia entre la expresión algebraica y la gráfica.<br />CE2.1<br />Modeliza situaciones reales mediante funciones y analiza cómo cambian al variar condiciones o parámetros.<br />CE3.1<br />Argumenta de forma razonada por qué una transformación produce un determinado efecto en la gráfica.<br />CE4.1<br />Utiliza GeoGebra u otras herramientas digitales para explorar transformaciones y comunicar resultados.<br />CE5.1<br />Interpreta gráficas relacionadas con fenómenos sociales, ambientales o económicos, conectando con los ODS.<br />CE6.1<br />Establece conexiones entre las transformaciones de funciones y fenómenos reales (crecimiento, desplazamientos, escalas, simetrías).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777742728285-8get423en","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>CE1.1<br />Identifica y describe el efecto de modificar parámetros en funciones básicas (lineales, cuadráticas, etc.).<br />CE1.2<br />Representa gráficamente funciones transformadas y verifica la coherencia entre la expresión algebraica y la gráfica.<br />CE2.1<br />Modeliza situaciones reales mediante funciones y analiza cómo cambian al variar condiciones o parámetros.<br />CE3.1<br />Argumenta de forma razonada por qué una transformación produce un determinado efecto en la gráfica.<br />CE4.1<br />Utiliza GeoGebra u otras herramientas digitales para explorar transformaciones y comunicar resultados.<br />CE5.1<br />Interpreta gráficas relacionadas con fenómenos sociales, ambientales o económicos, conectando con los ODS.<br />CE6.1<br />Establece conexiones entre las transformaciones de funciones y fenómenos reales (crecimiento, desplazamientos, escalas, simetrías).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777742762295-nfhurb9xg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3.Metodologías Activas</pageName>
+  <odeNavStructureOrder>20</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3.Metodologías Activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3.Metodologías Activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777742762295-nfhurb9xg</odePageId>
+      <odeBlockId>block-1777743080495-f97sp4jdg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777742762295-nfhurb9xg</odePageId>
+          <odeBlockId>block-1777743080495-f97sp4jdg</odeBlockId>
+          <odeIdeviceId>idevice-1777743080493-lg2hdpuf3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Design thinking, o Pensamiento de Diseño,  es una metodología de diseño de resolución de problemas que te permite desarrollar soluciones centradas en las personas. A los alumnos se les entrega como actividad encontrar las rectas, parábolas o hipérbolas que se ajustan a un dibujo generado por IA, sin indicaciones de cómo conseguir ajustar las ecuaciones de cada función; ellos deben aprender, por ensayo-error, como se desplazan las funciones mediante cambios en determinadas partes de las mismas y elaborar un informe de conclusiones que explicarán al conjunto de la clase en una infografía como producto final de la situación de aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777743080493-lg2hdpuf3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Design thinking, o Pensamiento de Diseño,  es una metodología de diseño de resolución de problemas que te permite desarrollar soluciones centradas en las personas. A los alumnos se les entrega como actividad encontrar las rectas, parábolas o hipérbolas que se ajustan a un dibujo generado por IA, sin indicaciones de cómo conseguir ajustar las ecuaciones de cada función; ellos deben aprender, por ensayo-error, como se desplazan las funciones mediante cambios en determinadas partes de las mismas y elaborar un informe de conclusiones que explicarán al conjunto de la clase en una infografía como producto final de la situación de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777743278149-54ko2pbp0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4.Vinculación con proyectos de centro</pageName>
+  <odeNavStructureOrder>21</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.Vinculación con proyectos de centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4.Vinculación con proyectos de centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777743278149-54ko2pbp0</odePageId>
+      <odeBlockId>block-1777743283478-gqxtab1rg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777743278149-54ko2pbp0</odePageId>
+          <odeBlockId>block-1777743283478-gqxtab1rg</odeBlockId>
+          <odeIdeviceId>idevice-1777743283475-vu4y1rn1r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. PLEI – Plan de Lectura, Escritura e Investigación<br />La actividad contribuye al PLEI porque:</p>
+<p>Requiere interpretar textos discontinuos (gráficas, tablas, expresiones algebraicas), una forma de lectura científica esencial.<br />Promueve la lectura crítica de información visual, especialmente cuando se analizan gráficas reales relacionadas con fenómenos sociales o ambientales.<br />Fomenta la expresión escrita al justificar el efecto de las transformaciones de funciones.<br />Impulsa la investigación guiada cuando el alumnado explora patrones y formula conjeturas.<br />Aporte directo: mejora la competencia lectora en contextos STEM y la comunicación matemática.</p>
+<p> <br />2. PAD – Plan de Atención a la Diversidad<br />La situación de aprendizaje se adapta al PAD porque:</p>
+<p>Ofrece múltiples representaciones (gráfica, algebraica, digital, manipulativa), facilitando el acceso al contenido a alumnado con distintos estilos de aprendizaje.<br />Permite ajustes de ritmo gracias al uso de herramientas digitales que proporcionan retroalimentación inmediata.<br />Facilita la inclusión mediante actividades cooperativas donde cada alumno puede aportar desde sus fortalezas.<br />Incluye andamiajes visuales que ayudan a quienes presentan dificultades en abstracción.<br />Aporte directo: garantiza una enseñanza accesible, flexible y equitativa.</p>
+<p> <br />3. PDC – Programa de Diversificación Curricular / PMAR<br />La actividad encaja con los principios del PDC/PMAR porque:</p>
+<p>Utiliza metodologías activas y visuales que favorecen la comprensión de conceptos abstractos.<br />Permite trabajar contenidos funcionales y aplicados a la vida real (interpretación de gráficas, análisis de tendencias).<br />Facilita el aprendizaje significativo mediante la manipulación directa de funciones en entornos digitales.<br />Aporte directo: refuerza aprendizajes instrumentales y mejora la motivación del alumnado con necesidades específicas.</p>
+<p> <br />4. PROA+<br />La SA se vincula con PROA+ porque:</p>
+<p>Ofrece actividades estructuradas que permiten refuerzo educativo en pequeños grupos.<br />Facilita el acompañamiento personalizado mediante tareas digitales que permiten monitorizar el progreso.<br />Favorece la autonomía y la autorregulación del aprendizaje.<br />Aporte directo: contribuye a reducir brechas de aprendizaje y mejorar el rendimiento en matemáticas.</p>
+<p> <br />5. Plan Digital de Centro<br />La actividad está alineada con el Plan Digital porque:</p>
+<p>Integra el uso de GeoGebra u otras herramientas TIC para la representación dinámica de funciones.<br />Desarrolla la competencia digital del alumnado en análisis de datos, visualización y modelización.<br />Promueve el uso responsable y crítico de la tecnología.<br />Aporte directo: impulsa la transformación digital del aula y el aprendizaje activo.</p>
+<p> <br />6. Plan de Convivencia<br />La SA contribuye al Plan de Convivencia mediante:</p>
+<p>Actividades cooperativas donde se fomenta la escucha activa, el respeto y la corresponsabilidad.<br />Dinámicas de trabajo en equipo para resolver retos matemáticos.<br />Desarrollo de habilidades socioemocionales como la gestión de la frustración y la perseverancia.<br />Aporte directo: mejora el clima de aula y la convivencia positiva.</p>
+<p> <br />7. Biblioteca Escolar / Plan Lector<br />La actividad puede integrarse con la Biblioteca Escolar mediante:</p>
+<p>Consulta de recursos digitales y materiales divulgativos sobre funciones y gráficas.<br />Lectura de artículos o infografías relacionadas con datos reales (clima, economía, movilidad…).<br />Aporte directo: promueve el uso de la biblioteca como espacio de aprendizaje científico.</p>
+<p> <br />8. Programas de Innovación (STEAM, Aula del Futuro, etc.)<br />La SA encaja con programas STEAM porque:</p>
+<p>Integra matemáticas, tecnología y pensamiento computacional.<br />Fomenta la experimentación, la creatividad y la resolución de problemas.<br />Aporte directo: impulsa metodologías innovadoras y aprendizaje interdisciplinar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777743283475-vu4y1rn1r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. PLEI – Plan de Lectura, Escritura e Investigación<br />La actividad contribuye al PLEI porque:</p>\n<p>Requiere interpretar textos discontinuos (gráficas, tablas, expresiones algebraicas), una forma de lectura científica esencial.<br />Promueve la lectura crítica de información visual, especialmente cuando se analizan gráficas reales relacionadas con fenómenos sociales o ambientales.<br />Fomenta la expresión escrita al justificar el efecto de las transformaciones de funciones.<br />Impulsa la investigación guiada cuando el alumnado explora patrones y formula conjeturas.<br />Aporte directo: mejora la competencia lectora en contextos STEM y la comunicación matemática.</p>\n<p> <br />2. PAD – Plan de Atención a la Diversidad<br />La situación de aprendizaje se adapta al PAD porque:</p>\n<p>Ofrece múltiples representaciones (gráfica, algebraica, digital, manipulativa), facilitando el acceso al contenido a alumnado con distintos estilos de aprendizaje.<br />Permite ajustes de ritmo gracias al uso de herramientas digitales que proporcionan retroalimentación inmediata.<br />Facilita la inclusión mediante actividades cooperativas donde cada alumno puede aportar desde sus fortalezas.<br />Incluye andamiajes visuales que ayudan a quienes presentan dificultades en abstracción.<br />Aporte directo: garantiza una enseñanza accesible, flexible y equitativa.</p>\n<p> <br />3. PDC – Programa de Diversificación Curricular / PMAR<br />La actividad encaja con los principios del PDC/PMAR porque:</p>\n<p>Utiliza metodologías activas y visuales que favorecen la comprensión de conceptos abstractos.<br />Permite trabajar contenidos funcionales y aplicados a la vida real (interpretación de gráficas, análisis de tendencias).<br />Facilita el aprendizaje significativo mediante la manipulación directa de funciones en entornos digitales.<br />Aporte directo: refuerza aprendizajes instrumentales y mejora la motivación del alumnado con necesidades específicas.</p>\n<p> <br />4. PROA+<br />La SA se vincula con PROA+ porque:</p>\n<p>Ofrece actividades estructuradas que permiten refuerzo educativo en pequeños grupos.<br />Facilita el acompañamiento personalizado mediante tareas digitales que permiten monitorizar el progreso.<br />Favorece la autonomía y la autorregulación del aprendizaje.<br />Aporte directo: contribuye a reducir brechas de aprendizaje y mejorar el rendimiento en matemáticas.</p>\n<p> <br />5. Plan Digital de Centro<br />La actividad está alineada con el Plan Digital porque:</p>\n<p>Integra el uso de GeoGebra u otras herramientas TIC para la representación dinámica de funciones.<br />Desarrolla la competencia digital del alumnado en análisis de datos, visualización y modelización.<br />Promueve el uso responsable y crítico de la tecnología.<br />Aporte directo: impulsa la transformación digital del aula y el aprendizaje activo.</p>\n<p> <br />6. Plan de Convivencia<br />La SA contribuye al Plan de Convivencia mediante:</p>\n<p>Actividades cooperativas donde se fomenta la escucha activa, el respeto y la corresponsabilidad.<br />Dinámicas de trabajo en equipo para resolver retos matemáticos.<br />Desarrollo de habilidades socioemocionales como la gestión de la frustración y la perseverancia.<br />Aporte directo: mejora el clima de aula y la convivencia positiva.</p>\n<p> <br />7. Biblioteca Escolar / Plan Lector<br />La actividad puede integrarse con la Biblioteca Escolar mediante:</p>\n<p>Consulta de recursos digitales y materiales divulgativos sobre funciones y gráficas.<br />Lectura de artículos o infografías relacionadas con datos reales (clima, economía, movilidad…).<br />Aporte directo: promueve el uso de la biblioteca como espacio de aprendizaje científico.</p>\n<p> <br />8. Programas de Innovación (STEAM, Aula del Futuro, etc.)<br />La SA encaja con programas STEAM porque:</p>\n<p>Integra matemáticas, tecnología y pensamiento computacional.<br />Fomenta la experimentación, la creatividad y la resolución de problemas.<br />Aporte directo: impulsa metodologías innovadoras y aprendizaje interdisciplinar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777743381301-0m6pny61n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5.Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>23</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5.Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5.Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777743381301-0m6pny61n</odePageId>
+      <odeBlockId>block-1777743457545-dk4ss8tf5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777743381301-0m6pny61n</odePageId>
+          <odeBlockId>block-1777743457545-dk4ss8tf5</odeBlockId>
+          <odeIdeviceId>idevice-1777743457543-j4e3ozf9z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>CONCURSO DE FOTOGRAFIA Y DIGITALIZACIÓN POR FUNCIONES</p>
+<p>Se propone un concurso para reflejar lo aprendido, en el que los alumnos presentarán una fotografía y le añadirán las funciones correspondientes de la manera mas original. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777743457543-j4e3ozf9z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>CONCURSO DE FOTOGRAFIA Y DIGITALIZACIÓN POR FUNCIONES</p>\n<p>Se propone un concurso para reflejar lo aprendido, en el que los alumnos presentarán una fotografía y le añadirán las funciones correspondientes de la manera mas original. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777744431661-k8jmtaca4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6.Atribución y descarga</pageName>
+  <odeNavStructureOrder>24</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6.Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6.Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777745126271-prn1axwc6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Descarga este eXe</pageName>
+  <odeNavStructureOrder>25</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Descarga este eXe</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777745126271-prn1axwc6</odePageId>
+      <odeBlockId>block-1777745154488-didakgyjl</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777745126271-prn1axwc6</odePageId>
+          <odeBlockId>block-1777745154488-didakgyjl</odeBlockId>
+          <odeIdeviceId>idevice-1777745154487-rdh1e3ymi</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">RETO AI CHALLENGE. DIBUJANDO CON FUNCIONES</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Aurora Fernández González</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
